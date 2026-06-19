@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { font-feature-settings: "cv11", "ss01", "ss03"; }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center gap-2 bg-primary-500 hover:bg-primary-600 text-white font-semibold px-6 py-3 rounded-full transition-all shadow-lg shadow-primary-500/20 hover:shadow-xl hover:shadow-primary-500/30 hover:-translate-y-0.5;
+  }
+  .btn-outline {
+    @apply inline-flex items-center gap-2 border-2 border-primary-500 text-primary-500 hover:bg-primary-500 hover:text-white font-semibold px-6 py-3 rounded-full transition-all;
+  }
+  .card {
+    @apply bg-white rounded-3xl p-8 border border-gray-200 hover:border-primary-500/50 hover:shadow-2xl hover:shadow-primary-500/10 transition-all;
+  }
+  .section {
+    @apply max-w-7xl mx-auto px-6 sm:px-8 py-20;
+  }
+  .h-display {
+    @apply text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight;
+  }
+  .h-section {
+    @apply text-3xl sm:text-4xl font-extrabold tracking-tight;
+  }
+  .badge {
+    @apply inline-flex items-center gap-1.5 bg-primary-50 text-primary-700 text-sm font-semibold px-3 py-1 rounded-full;
+  }
+}
